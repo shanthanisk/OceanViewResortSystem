@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ocean View Resort - Help Section</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f4c75, #3282b8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .help-container {
+            width: 800px;
+            background: rgba(255,255,255,0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0f4c75;
+            font-size: 26px;
+        }
+
+        .help-section {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f4f6f9;
+            border-radius: 10px;
+        }
+
+        .help-section h3 {
+            margin-bottom: 8px;
+            color: #0f4c75;
+        }
+
+        .help-section p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #0f4c75;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .help-container {
+                width: 95%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="help-container">
+
+    <h2>Help & User Guidelines</h2>
+
+    <div class="help-section">
+        <h3>1. Login</h3>
+        <p>Enter your username and password to access the reservation system securely.</p>
+    </div>
+
+    <div class="help-section">
+        <h3>2. Add Reservation</h3>
+        <p>Click "Add Reservation" to store guest information including reservation number, guest name, address, contact number, room type, check-in and check-out dates.</p>
+    </div>
+
+    <div class="help-section">
+        <h3>3. View Reservation</h3>
+        <p>Use the reservation number to search and display complete booking details.</p>
+    </div>
+
+    <div class="help-section">
+        <h3>4. Calculate Bill</h3>
+        <p>Enter the room rate and number of nights to automatically calculate the total stay cost.</p>
+    </div>
+
+    <div class="help-section">
+        <h3>5. Logout</h3>
+        <p>Click Logout to safely exit the system.</p>
+    </div>
+
+    <div class="back-link">
+        <a href="dashboard.html"> Back to Dashboard</a>
+    </div>
+
+</div>
+
+</body>
+</html>

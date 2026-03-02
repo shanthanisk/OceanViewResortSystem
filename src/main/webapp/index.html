@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ocean View Resort - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+
+    <!-- Logo -->
+    <div class="logo">
+        <img src="images/logo.png" alt="Resort Logo">
+    </div>
+
+    <h2>User Login</h2>
+
+    <!-- Login Form Connected to Servlet -->
+    <form action="LoginServlet" method="post">
+
+        <div class="input-group">
+            <input type="text" name="username" placeholder="Username" required>
+        </div>
+
+        <div class="input-group">
+            <input type="password" name="password" placeholder="Password" required>
+        </div>
+
+        <a href="#" class="forgot">Forgot Password?</a>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

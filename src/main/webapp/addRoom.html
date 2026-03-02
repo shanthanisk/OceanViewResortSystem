@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add New Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="addroom-body">
+
+    <div class="addroom-container">
+
+        <h2>Add New Room</h2>
+
+        <form action="AddRoomServlet" method="post">
+
+            <input type="text" 
+                   name="room_number" 
+                   placeholder="Room Number" 
+                   required>
+
+            <input type="text" 
+                   name="room_type" 
+                   placeholder="Room Type (Deluxe / Standard)" 
+                   required>
+
+            <input type="number" 
+                   name="price" 
+                   placeholder="Price" 
+                   required>
+
+            <button type="submit">Save Room</button>
+
+        </form>
+
+        <a href="dashboard.html">Back to Dashboard</a>
+
+    </div>
+
+</body>
+</html>
